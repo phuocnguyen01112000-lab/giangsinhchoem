@@ -23,7 +23,7 @@ const BOY={src:'../assets/boy.png',cols:4,rows:3,row:{D:0,U:1,L:2}};       // �
 const BOY_NAME='Anh';
 const BOY_LINES=[
   'Em bé đọc thư xong rồi hả?',
-  'Đừng ở trong phòng nữa, đi theo anh ra chỗ này xíu nhé!',
+  'em bé iu đi theo anh nhé',
   'Anh có một khu vườn tuyết đầy mấy bé cute dành cho em bé nè ♥'
 ];
 const WISHES=[
@@ -32,9 +32,13 @@ const WISHES=[
   'anh nhớ em bé iu quó iiii',
   'bbi iu của anh giáng sinh thật nhìu niềm vui nhó',
   'i miss uuuuu',
-  'moah moah moah'
+  'moah moah moah',
+  'em bé iu xinh đẹp nhứt trên đời',
+  'em bé iu cute quó iiii',
+  'chúc em bé ngày càng xinh đẹp thêm nhìu nữa nhó',
+  'anh sẽ lun iu iu iu em bé iu nhìu thật nhìu',
 ];
-const GARDEN_COUNT=12;   // số bé thú mỗi lượt trong khu vườn tuyết
+const GARDEN_COUNT=24;   // số bé thú mỗi lượt trong khu vườn tuyết
 const LV=[
  {name:'BỤI CỎ',  coins:14,loop:14,hearts:1,mons:['slime','slime','slime']},
  {name:'VƯỜN ONG',coins:18,loop:24,hearts:2,mons:['slime','slime','bee','chaser']},
@@ -799,7 +803,7 @@ addEventListener('keydown',e=>{
       if(k==='Space'||k==='Enter'||k==='KeyE'){
         e.preventDefault();
         if(letterOpen)closeLetter();
-        else if(nearBoyRoom())startBoyCutscene(['Em bé muốn quay lại khu vườn tuyết chơi tiếp hả?','Đi cùng anh nào ♥']);
+        else if(nearBoyRoom())startBoyCutscene(['Em bé muốn quay lại khu vườn tuyết chơi tiếp haaa?','Đi theo anh nèee ♥']);
         else if(nearTable())openLetter();
       }else if(k==='Escape'){if(letterOpen)closeLetter();else toSelect()}
       return;
